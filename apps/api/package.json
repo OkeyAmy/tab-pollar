@@ -16,7 +16,7 @@
     "@tab/policy": "workspace:*",
     "@tab/pollar": "workspace:*",
     "@tab/shared": "workspace:*",
-    "hono": "^4.9.0",
+    "hono": "^4.13.26",
     "zod": "^4.6.7"
   },
   "devDependencies": {
